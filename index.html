@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0c0e11" />
+    <title>Sablon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="labels"></div>
+    <div id="hud" aria-hidden="true">
+      <article id="sms">
+        <header>
+          <span>Martin</span>
+          <time id="clock">22:14</time>
+        </header>
+        <p id="sms-text"></p>
+        <footer>
+          <span id="sms-meta"></span>
+          <span id="sms-pay"></span>
+        </footer>
+      </article>
+
+      <div id="map-wrap">
+        <span class="map-kicker">Quartier</span>
+        <canvas id="minimap" width="336" height="336"></canvas>
+        <span class="north">N</span>
+      </div>
+
+      <div id="who">
+        <strong>Lina</strong>
+        <span>coursier · <em id="cash">35 €</em></span>
+      </div>
+
+      <div id="cluster" hidden>
+        <div class="cluster-top">
+          <span id="gear">N</span>
+          <span id="radio">Radio Docks</span>
+        </div>
+        <div class="speed-row">
+          <span id="speed">0</span>
+          <span class="unit">km/h</span>
+        </div>
+      </div>
+
+      <div id="prompt"></div>
+      <div id="look-hint">Clique dans l'image pour regarder autour</div>
+    </div>
+
+    <div id="title">
+      <div class="title-copy">
+        <p class="kicker">Port de nuit</p>
+        <h1>Sablon</h1>
+        <p class="lead">
+          Il a plu sur les docks. Les voitures du garage dorment le long du quai,
+          et Martin a un colis qui n'aime pas l'humidité.
+        </p>
+        <button id="play" type="button" disabled>Le quai s'allume…</button>
+        <ul class="keys">
+          <li><kbd>ZQSD</kbd> marcher, conduire</li>
+          <li><kbd>Shift</kbd> courir</li>
+          <li><kbd>F</kbd> monter, descendre</li>
+          <li><kbd>E</kbd> prendre, déposer</li>
+          <li><kbd>Espace</kbd> frein à main</li>
+          <li><kbd>M</kbd> couper le moteur</li>
+        </ul>
+        <p id="boot-error" class="error" hidden></p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
