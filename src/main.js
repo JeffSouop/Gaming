@@ -16,6 +16,8 @@ async function boot() {
     game.start();
   };
 
+  
+
   play.addEventListener('click', start);
   window.addEventListener('keydown', (event) => {
     if (event.code === 'Enter') start();
