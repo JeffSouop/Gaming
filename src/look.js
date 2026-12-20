@@ -9,6 +9,8 @@ async function loadTexture(url) {
   return tex;
 }
 
+
+
 export async function loadLook() {
   const [asphalt, paving] = await Promise.all([
     loadTexture('/textures/asphalt.png'),
